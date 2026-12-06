@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.laitos-collab.pixelviz",
+  "name": "Visualiseur pixel",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "A pixel spectrum analyser that dances to the music playing on your PC, with the track name.",
+  "author": "laitos-collab"
+}

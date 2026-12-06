@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "companion": {
+      "type": "string",
+      "label": "PC companion address (IP:port)",
+      "default": "127.0.0.1:8765",
+      "max_length": 40
+    },
+    "style": {
+      "type": "enum",
+      "label": "Style at start",
+      "default": "retro",
+      "options": [
+        { "value": "retro", "label": "Retro LED" },
+        { "value": "solid", "label": "Solid" },
+        { "value": "mirror", "label": "Mirror" },
+        { "value": "fire", "label": "Fire" },
+        { "value": "rainbow", "label": "Rainbow" }
+      ]
+    }
+  }
+}
