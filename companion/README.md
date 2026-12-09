@@ -1,4 +1,8 @@
-# PC companion for Visualiseur pixel
+# Companion for Visualiseur pixel
+
+On macOS, use the [native menu-bar companion](macos/README.md).
+
+## Windows
 
 The BUSY Bar has no microphone and cannot see what your computer plays. This small script, for Windows 10/11, does it for the bar:
 
